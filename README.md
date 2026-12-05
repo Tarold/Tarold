@@ -1,8 +1,8 @@
 ### Hi, I'm Oleksii 👋
 
-**Backend engineer · Node.js · TypeScript · PostgreSQL**
+**Full-stack engineer · TypeScript · React · Node.js · PostgreSQL**
 
-I have 3+ years of TypeScript in production SaaS. I started on the front end in 2023 and have worked full-stack and backend since 2025. I build Node.js services (NestJS, Express, tRPC) on PostgreSQL and PL/pgSQL, with Redis/Bull queues, third-party integrations and LLM features. I like bringing legacy systems under test and tracing production defects to their root cause. I've worked on UK energy billing, US insurance claims and enterprise IT integrations.
+I have 3+ years of TypeScript in production SaaS. I was React-focused until 2025 and have worked full-stack, with a backend focus, since then. On the front end I build React and Next.js interfaces (Redux, RxJS, Tiptap/ProseMirror editors). On the back end I build Node.js services (NestJS, Express, tRPC) on PostgreSQL and PL/pgSQL, with Redis/Bull queues, third-party integrations and LLM features. I like bringing legacy systems under test and tracing production defects to their root cause. I've worked on UK energy billing, US insurance claims and enterprise IT integrations.
 
 My commercial code is under NDA. The projects below are what I build in my own time, mostly to dig into performance, simulation and real-time sync.
 
@@ -16,10 +16,10 @@ My commercial code is under NDA. The projects below are what I build in my own t
 
 #### Tech
 
-**Languages:** TypeScript · JavaScript (Node.js 22) · SQL · PL/pgSQL
+**Languages:** TypeScript · JavaScript (Node.js) · SQL · PL/pgSQL
+**Frontend:** React · Next.js · Redux · RxJS · Tiptap/ProseMirror · Tailwind CSS · styled-components · Storybook
 **Backend:** NestJS · Express · tRPC · REST · Zod · webhooks · Bull/BullMQ · Redis · Puppeteer
-**Databases:** PostgreSQL · Supabase · Prisma · TypeORM · Sequelize
-**Testing:** Jest · Vitest · Playwright · Docker-based integration tests · mutation testing
-**Infrastructure:** Docker · AWS (S3, SSM, Lambda) · Fly.io · nginx · Sentry · GitHub Actions · Turborepo · Nx
-**Frontend:** React · Next.js · TipTap/ProseMirror · Tailwind CSS · RxJS
-**AI:** OpenAI · Anthropic Claude · Google Vertex AI · Claude Code
+**Databases:** PostgreSQL · Supabase · Prisma · TypeORM · Sequelize · Liquibase
+**Testing:** Jest · Vitest · Testing Library · supertest · Docker-based integration tests · mutation testing
+**Infrastructure:** Docker · AWS (Lambda, S3, SES) · Serverless Framework · nginx · Sentry · GitLab CI · Turborepo · Nx
+**AI:** OpenAI API · Reducto · Extend AI · Claude Code
